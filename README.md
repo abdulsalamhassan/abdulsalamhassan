@@ -6,7 +6,7 @@ I design and build AI and operational systems for universities, health programs 
 
 I treat AI output as something to check, not something to trust. In the systems I design, code verifies what the model says and people make the decisions that matter.
 
-**[See my portfolio →](https://abdulsalamh.vercel.app)**
+**[See my portfolio →](https://abdulsalamh.site)**
 
 ---
 
