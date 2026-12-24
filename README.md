@@ -2,9 +2,11 @@
 
 **AI Product Engineer & CTO** · Mogadishu, Somalia
 
-I design and build AI and operational systems for universities, health programs and businesses in Somalia.
+I'm a **self-taught engineer** from Somalia. I learned to code from online courses, documentation and a lot of practice, while studying Computer Science in Mogadishu.
 
-I treat AI output as something to check, not something to trust. In the systems I design, code verifies what the model says and people make the decisions that matter.
+In my first year at university I was already working as a full-stack developer. Today I lead Techpoint Solutions as CTO, build AI products at SIMAD AI Institute, and I'm still a student.
+
+My work is used by real institutions: exam moderation and staff appraisal at SIMAD University, and health programs at DirectAid. My rule for AI is simple: code checks what the model says, and people make the decisions.
 
 **[See my portfolio →](https://abdulsalam.site)**
 
