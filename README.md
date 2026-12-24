@@ -18,18 +18,6 @@ My work is used by real institutions: exam moderation and staff appraisal at SIM
 - **Software Engineer (Contract)**, DirectAid Somalia
 - **AI Product Engineer**, SIMAD AI Institute
 
-## Selected Work
-
-Most of my work lives in private repositories, so these link to the case studies.
-
-| Project | What it does | Status |
-| --- | --- | --- |
-| [AI Examination Moderation](https://www.abdulsalam.site/projects/simad-ai-exam-moderation) | Helps SIMAD University's moderation committee review exam papers, with AI evidence checked against the source | Live |
-| [MissionCare](https://www.abdulsalam.site/projects/missioncare) | Plans and runs humanitarian health programs, with offline registration and three languages | Live |
-| [Staff Performance Appraisal](https://www.abdulsalam.site/projects/simad-staff-appraisal) | Links attendance, evidence and reviews for 700+ university staff across three campuses | Live |
-| [Dersify](https://www.abdulsalam.site/projects/dersify) | English learning for universities and language institutes, with AI speaking practice | In development |
-| [UniMind](https://www.abdulsalam.site/projects/unimind) | Turns lecture documents into grounded answers, summaries and quizzes | Completed |
-
 ## Technical Stack
 
 **AI:** LLM Applications · RAG & Embeddings · Structured Outputs · Evidence Verification · Speech AI · Human-in-the-Loop  
