@@ -33,6 +33,4 @@ My work is used by real institutions: exam moderation and staff appraisal at SIM
 
 ## Connect
 
-Open to select projects and collaborations.
-
 [Portfolio](https://www.abdulsalam.site) · [LinkedIn](https://www.linkedin.com/in/abdulsalamhassan11/) · [Email](mailto:abdulsalam.shiikhow@gmail.com)
